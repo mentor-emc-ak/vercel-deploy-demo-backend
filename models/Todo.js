@@ -15,6 +15,11 @@ const todoSchema = new mongoose.Schema({
     type: Boolean,
     default: false
   },
+  userId: {
+    type: String,
+    required: [true, 'User ID is required'],
+    trim: true
+  },
   createdAt: {
     type: Date,
     default: Date.now

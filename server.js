@@ -2,7 +2,7 @@ import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
 import mongoose from 'mongoose';
-import todoRoutes from './routes/todoRoutes.js';
+import todoRoutes from './routes/todo.routes.js';
 
 dotenv.config();
 
